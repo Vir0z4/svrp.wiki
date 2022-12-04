@@ -8,12 +8,12 @@ These are the important files for the Windows installation, they contain everyth
 
 Sony sometimes hid the files. On some recoveries, you can find them on the root, but on others, they are hidden in the "data" folder.
 
-**In order to find them quickly, use the "Search" function on explorer simply by typing `.sny`. Then, copy over all the files (make sure to check all discs!).**
+**In order to find them quickly, use the "Search" function on explorer simply by typing `.sny`. Then, copy all the files to a writable folder which path does not contain spaces (make sure to check all discs!).**
 
 **Sometimes no .sny files can be found on the first recovery disc, but can be found on the second, third, or vice versa.** If no .sny files can be found, your recovery is not yet supported.
 
 ## Getting .mod files
 
-**In order to find .mod files, use the "Search" function on explorer simply by typing `.mod`. Then, copy over desired files (make sure to check all discs!).**
+**In order to find .mod files, use the "Search" function on explorer simply by typing `.mod`. Then, copy all desired files to a writable folder which path does not contain spaces (make sure to check all discs!).**
 
 These files have mostly random names, and cannot be used to identify which app is which .mod file. Please only use these .mod files if you want to install app by app. If you want to install Windows, they are not needed as they are already bundled with the WIM extracted by SVRP.
