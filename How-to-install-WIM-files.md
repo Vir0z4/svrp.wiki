@@ -10,16 +10,26 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * First, boot into the PE environment on the target machine, and enter the command prompt (using Shift+F10 or "Repair your computer").
 
-* Type `diskpart`. Then `list disk`. Find the number of the disk you want to install the WIM on (example: Disk 0). 
+* Type `diskpart`
 
-* Then, type `select disk (enter disk number)`.
+* Then `list disk`
 
-* Type `list vol`. Find the letter "Ltr" of the partition you wish to install the WIM on.
+* Find the number of the disk you want to install the WIM on.
 
-* Type `exit`.
+* Then, type `select disk (disk number)`
+
+* Type `list vol`
+
+* Find the letter "Ltr" and number of the partition you wish to install the WIM on.
+
+* Type `select vol (number of partition)`
+
+* Type `format quick` (THIS WILL WIPE ALL DATA ON PARTITION)
+
+* Type `exit`
 
 ## Applying the WIM
 
-* Navigate to the area where you transferred wimlib-imagex with the command `cd (enter path)`.
+* Navigate to the area where you transferred wimlib-imagex with the command `cd (path)` (find partition letter using diskpart)
 
-* To start the installation, execute the command `wimlib-imagex.exe apply (name of wim).wim 1 (letter of partition you wish to install the WIM on):\`
+* To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 (letter of partition you wish to install the WIM on):\`
