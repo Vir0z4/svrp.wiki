@@ -1,6 +1,6 @@
 ## Preparations
 
-Please mount your recovery partition, insert your recovery discs, or extract ISOs.
+Please mount your recovery partition, insert your recovery discs, or extract ISOs (using 7-Zip or Win-RAR).
 
 ## Getting .sny files
 
