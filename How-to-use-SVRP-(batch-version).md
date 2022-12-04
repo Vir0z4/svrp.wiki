@@ -1,5 +1,5 @@
 ## Preparations
-First, locate all the patchable files on your recovery partition or discs. These files should have a .sny file extention (if you do not have .sny files, your recovery partition or discs aren't supported yet). Make sure to check every disc for patchable files!
+First, locate all the patchable (.sny) files on your recovery partition or discs using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-files). These files should have a .sny file extention (if you do not have .sny files, your recovery partition or discs aren't supported yet). Make sure to check every disc for patchable files!
 
 Then, copy all the patchable files from the recovery partition or discs to a writable folder, which complete path does not contain spaces (example: "C:\vaiorecoveryfiles"). The folder must contain only the patchable files.
 
