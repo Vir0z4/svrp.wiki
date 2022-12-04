@@ -1,1 +1,0 @@
-Welcome to the SVRP documentation! WIP
