@@ -6,7 +6,7 @@ Please mount your recovery partition, insert your recovery discs, or extract ISO
 
 These are the important files for the Windows installation, they contain everything, including apps.
 
-Sony sometimes hid the files. On some recoveries, you can find them on the root, but on others, they are hidden in the "data" folder.
+Sony sometimes hid the files. On some recoveries, you can find them on the root folder, but on others, they are hidden in the "data" folder.
 
 **In order to find them quickly, use the "Search" function on explorer simply by typing `.sny`. Then, copy over all the files (make sure to check all discs!).**
 
