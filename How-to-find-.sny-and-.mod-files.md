@@ -14,7 +14,7 @@ Sony sometimes hid the files. On some recoveries, you can find them on the root,
 
 ## Getting .mod files
 
-Please only use these .mod files if you want to install app by app. If you want to install Windows, they are not needed as they are already bundled with the WIM extracted by SVRP.
+.mod files contain some software that is already bundled inside .sny files. So, use these .mod files only if you want to install a specific app.
 
 **In order to find .mod files, use the "Search" function on explorer simply by typing `.mod`. Then, copy all desired files to a writable folder which path does not contain spaces (make sure to check all discs!).**
 
