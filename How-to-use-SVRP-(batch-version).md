@@ -9,16 +9,28 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (example: "C:\SVRP").
 
-## Using SVRP
+## Using SVRP for .sny
 
-Start the program. You will then be asked to copy and paste the full path to the folder with patchable files.
+* Start the program. Type "1" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
-After that, you will be asked to enter the full name of the first patchable file, which usually has the shortest name (example: sony.sny). You also need to enter the file extention.
+* After that, you will be asked to enter the full name of the first patchable file, which usually has the shortest name (example: sony.sny). You also need to enter the file extention.
 
-A UAC (User Account Control) prompt will open, click yes, then the first process will start. This process usually takes around 2-3 seconds. After the process was completed, you are asked to check the first patchable file. If the "date modified" was changed to the current time (time process 1 was ran), it means the process has succeded.
+* Process 1 will start. This process usually takes around 2-3 seconds. If an error happened during the process, please try again. **If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue.**
 
-Press enter to continue with process 2.
+* Press enter to continue with process 2.
 
-If process 2 succeded without errors, you should now find your WIM file in the input directory (folder with patchable files).
+* If process 2 succeded without errors, you should now find your WIM file in the input directory (folder with patchable files).
 
 To learn more on how to install WIM files, please visit this page.
+
+## Using SVRP for .mod files
+
+* Start the program. Type "2" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
+
+* After that, you will be asked to enter the full name of the .mod file to be extracted (example: MODJ-164418.mod). You also need to enter the file extention.
+
+* Process 1 will start. This process usually takes around 2-3 seconds. If an error happened during the process, please try again. **If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue.**
+
+* Press enter to continue with process 2.
+
+* If process 2 succeded without errors, the extracted .mod should be in the "extract" folder in the input folder (folder with patchable files).
