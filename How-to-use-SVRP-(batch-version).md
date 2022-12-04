@@ -21,7 +21,7 @@ Make sure you are installing SVRP in a writable directory which complete path do
 
 * If process 2 succeded without errors, you should now find your WIM file in the input directory (folder with patchable files).
 
-To learn more on how to install WIM files, please visit this page.
+To learn more on how to install WIM files, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
 
 ## Using SVRP for .mod files
 
