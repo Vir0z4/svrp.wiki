@@ -1,4 +1,4 @@
-### THIS GUIDE DOES NOT CURRENTLY WORK! It will be fixed today, 05/12/2022.
+### Some WIMs cannot be installed, as the Windows partition gets assigned a random letter (except C:) and System Reserved partition gets assigned C:. We are currently researching a solution.
 
 ## Preparations
 
@@ -20,13 +20,21 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Then, type `select disk (disk number)`
 
-* Type `list vol`
+* Type `clean`(THIS WILL WIPE ALL DATA ON DISK)
 
-* Find the letter "Ltr" and number of the partition you wish to install the WIM on.
+* Type `create partition primary size=500`
 
-* Type `select vol (number of partition)`
+* Type `format fs=ntfs quick label="System Reserved"`
 
-* Type `format quick` (THIS WILL WIPE ALL DATA ON PARTITION)
+* Type `assign letter=S`
+
+* Type `active`
+
+* Type `create partition primary`
+
+* Type `format fs=ntfs quick label="Windows"`
+
+* Type `assign letter=W`
 
 * Type `exit`
 
@@ -34,4 +42,13 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Navigate to the area where you transferred wimlib-imagex with the command `cd (path)` (find partition letter using diskpart)
 
-* To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 (letter of partition you wish to install the WIM on):\`
+* To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 W:`
+
+Then, to create the boot files, you can use **one** of these methods (try first, then second, then third):
+
+* `W:\Windows\System32\bcdboot.exe W:\Windows /s S:\`
+
+* `bcdboot.exe W:\Windows /s S:\`
+
+* `bootrec.exe /rebuildbcd`, then `bootrec.exe /fixboot`, then `bootrec.exe /fixmbr`
+
