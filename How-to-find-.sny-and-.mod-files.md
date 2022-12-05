@@ -4,7 +4,7 @@ Please mount your recovery partition, insert your recovery discs, or extract ISO
 
 ## Getting .sny files
 
-These are the important files for the Windows installation, they contain everything, including apps.
+**.sny files contain the WIM (Windows installation).**
 
 Sony sometimes hid the files. On some recoveries, you can find them on the root, but on others, they are hidden in the "data" folder.
 
@@ -14,7 +14,9 @@ Sony sometimes hid the files. On some recoveries, you can find them on the root,
 
 ## Getting .mod files
 
-.mod files contain some software that is already bundled inside .sny files. So, use these .mod files only if you want to install a specific app.
+**.mod files contain applications.**
+
+Sometimes, .mod files are already bundled inside .sny files. So before extracting .mod files, please extract the WIM from .sny files and install Windows. If applications are already installed, there is no need to extract .mod files. Otherwise, you need to extract all .mod files one by one and install them one by one on the Windows installation that originate from the .sny files.
 
 **In order to find .mod files, use the "Search" function on explorer simply by typing `.mod`. Then, copy all desired files to a writable folder which path does not contain spaces (make sure to check all discs!).**
 
