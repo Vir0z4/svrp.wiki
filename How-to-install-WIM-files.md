@@ -1,3 +1,5 @@
+### THIS GUIDE DOES NOT CURRENTLY WORK! It will be fixed today, 05/12/2022.
+
 ## Preparations
 
 First, you need a Windows PE environment that you can run on the target machine (Windows ISOs, etc...). 
