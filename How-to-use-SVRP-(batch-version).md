@@ -1,7 +1,8 @@
 ## Preparations
-First, locate all the patchable (.sny) files on your recovery partition or discs using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files). These files should have a .sny file extention (if you do not have .sny files, your recovery partition or discs aren't supported yet). Make sure to check every disc for patchable files!
+First, copy all the patchable (.sny and .mod) files from your recovery partition or discs using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files). 
+If you do not have .sny files (which are the most important), your recovery partition or discs aren't supported yet. If you don't have .mod files, but only .sny files, you can continue.
 
-Then, copy all the patchable files from the recovery partition or discs to a writable folder, which complete path does not contain spaces (example: "C:\vaiorecoveryfiles"). The folder must contain only the patchable files.
+**Make sure that you copied all the files to a writable folder which path contains NO spaces!**(example: "C:\patchfiles")
 
 ## Installing SVRP
 
@@ -9,7 +10,7 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (example: "C:\SVRP").
 
-## Using SVRP for .sny files
+## Using SVRP for .sny files (Windows installation)
 
 * Start the program. Type "1" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
@@ -21,9 +22,11 @@ Make sure you are installing SVRP in a writable directory which complete path do
 
 * If process 2 succeded without errors, you should now find your WIM file in the input directory (folder with patchable files).
 
-To learn more on how to install WIM files, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
+To learn more on how to install the WIM file (Windows), please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
 
-## Using SVRP for .mod files
+## Using SVRP for .mod files (Applications)
+
+Please only extract .mod files after installing Windows.
 
 * Start the program. Type "2" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
