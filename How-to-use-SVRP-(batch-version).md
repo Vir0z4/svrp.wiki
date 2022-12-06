@@ -10,7 +10,7 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (default: "C:\SVRP").
 
-The program must be ran as administrator.
+The program **must be ran from the executable** (SVRP.exe), **not** the batch file (SVRP.bat), as otherwise things will break!
 
 ## Using SVRP for .sny files (Windows installation)
 
