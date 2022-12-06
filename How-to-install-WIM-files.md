@@ -1,5 +1,3 @@
-### Some WIMs cannot be installed, as the Windows partition gets assigned a random letter (except C:) and System Reserved partition gets assigned C:. We are currently researching a solution.
-
 ## Preparations
 
 First, you need a Windows PE environment that you can run on the target machine (Windows ISOs, etc...). 
@@ -22,19 +20,13 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Type `clean`(THIS WILL WIPE ALL DATA ON DISK)
 
-* Type `create partition primary size=500`
-
-* Type `format fs=ntfs quick label="System Reserved"`
-
-* Type `assign letter=S`
-
-* Type `active`
-
 * Type `create partition primary`
 
-* Type `format fs=ntfs quick label="Windows"`
+* Type `format fs=ntfs quick`
 
-* Type `assign letter=W`
+* Type `assign letter=C` (if C is already assigned, deassign the other partition using `select volume (enter number)` and `remove letter=c`
+
+* Type `active`
 
 * Type `exit`
 
@@ -42,13 +34,12 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Navigate to the area where you transferred wimlib-imagex with the command `cd (path)` (find partition letter using diskpart)
 
-* To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 W:`
+* To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 C:`
 
-Then, to create the boot files, you can use **one** of these methods (try first, then second, then third):
+Then, to create the boot files, you must use this command:
 
-* `W:\Windows\System32\bcdboot.exe W:\Windows /s S:\`
+* `bcdboot.exe C:\Windows /s C:\`
 
-* `bcdboot.exe W:\Windows /s S:\`
+If the command is unknown, use a Windows 10 PE.
 
-* `bootrec.exe /rebuildbcd`, then `bootrec.exe /fixboot`, then `bootrec.exe /fixmbr`
-
+**Proceed to Post-installation guide.**
