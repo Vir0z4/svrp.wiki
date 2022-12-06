@@ -10,4 +10,6 @@ Normally, all Sony applications are already installed. If that's not the case, y
 
 Otherwise, **if you are not sure if all apps are installed**, please extract a couple of .mod files (preferably the biggest), and check if these apps are installed.
 
+Please only install the apps that are not installed, don't reinstall ones that are already installed.
+
 In our testing, we found that sometimes, all apps are installed, and sometimes, only VAIO apps and a couple other were installed.
