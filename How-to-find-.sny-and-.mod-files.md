@@ -24,6 +24,6 @@ Check [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation)
 
 **In order to find .mod files**, use the "Search" function on explorer simply by typing `.mod` (make sure to check **all** discs!). Then, copy all desired files to a **writable folder which path does not contain spaces**.
 
-These files have mostly random names, and cannot be used to identify which app is which .mod file.
+These files sometimes have random names, or are named after the application inside. Both are equally important.
 
 If you do not have any .mod files, but have .sny files, you can use SVRP.
