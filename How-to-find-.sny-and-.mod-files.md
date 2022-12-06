@@ -18,7 +18,7 @@ If no .sny files can be found, your recovery is not yet supported.
 
 **.mod files contain applications.**
 
-Sometimes, .mod files are already bundled inside .sny files. So before extracting .mod files, please extract the WIM from .sny files and install Windows. If applications are already installed, there is no need to extract .mod files. Otherwise, you need to extract all .mod files one by one and install them one by one on the Windows installation that originate from the .sny files.
+Sometimes, .mod files are already bundled inside .sny files. So before taking care of .mod files, please extract the WIM from .sny files and install Windows. If applications are already installed, there is no need to extract .mod files. Otherwise, you need to extract all .mod files one by one and install them one by one on the Windows installation that originate from the .sny files.
 
 **In order to find .mod files**, use the "Search" function on explorer simply by typing `.mod` (make sure to check **all** discs!). Then, copy all desired files to a **writable folder which path does not contain spaces**.
 
