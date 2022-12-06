@@ -8,7 +8,7 @@ After Windows has been successfully installed, **it is important** to let it boo
 
 Normally, all Sony applications are already installed. If that's not the case, you must install them by extracting .mod files.
 
-Otherwise, **if you are not sure if all apps are installed**, please extract a couple of .mod files (preferably the biggest), and check if these apps are installed.
+**If you are not sure if all apps are installed**, please extract a couple of .mod files (preferably the biggest), and check if these apps are installed.
 
 Please only install the apps that are not installed, don't reinstall ones that are already installed.
 
