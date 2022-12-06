@@ -12,6 +12,8 @@ Sony sometimes hid the files. On some recoveries, you can find them on the root,
 
 **Sometimes no .sny files can be found on the first recovery disc**, but can be found on the second, third, or vice versa. If no .sny files can be found, your recovery is not yet supported.
 
+If you do not have .sny files, your recovery partition or discs aren't supported yet.
+
 ## Getting .mod files
 
 **.mod files contain applications.**
