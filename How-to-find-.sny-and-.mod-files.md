@@ -10,9 +10,9 @@ Sony sometimes hid the files. On some recoveries, you can find them on the root,
 
 **In order to find them quickly**, use the "Search" function on explorer simply by typing `.sny` (make sure to check **all** discs!). Then, copy all the files to a **writable folder which path does not contain spaces**.
 
-**Sometimes no .sny files can be found on the first recovery disc**, but can be found on the second, third, or vice versa. If no .sny files can be found, your recovery is not yet supported.
+**Sometimes no .sny files can be found on the first recovery disc**, but can be found on the second, third, or vice versa. 
 
-If you do not have .sny files, your recovery partition or discs aren't supported yet.
+If no .sny files can be found, your recovery is not yet supported.
 
 ## Getting .mod files
 
@@ -22,4 +22,6 @@ Sometimes, .mod files are already bundled inside .sny files. So before extractin
 
 **In order to find .mod files**, use the "Search" function on explorer simply by typing `.mod` (make sure to check **all** discs!). Then, copy all desired files to a **writable folder which path does not contain spaces**.
 
-These files have mostly random names, and cannot be used to identify which app is which .mod file. 
+These files have mostly random names, and cannot be used to identify which app is which .mod file.
+
+If you do not have any .mod files, but have .sny files, you can use SVRP.
