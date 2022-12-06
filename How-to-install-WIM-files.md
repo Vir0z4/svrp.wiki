@@ -42,4 +42,4 @@ Then, to create the boot files, you must use this command:
 
 If the command is unknown, use a Windows 10 PE.
 
-**Proceed to Post-installation guide.**
+**Proceed to [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide.**
