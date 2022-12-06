@@ -10,6 +10,8 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (example: "C:\SVRP").
 
+The program must be ran as administrator.
+
 ## Using SVRP for .sny files (Windows installation)
 
 * Start the program. Type "1" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
