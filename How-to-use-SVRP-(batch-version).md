@@ -8,7 +8,7 @@ If you do not have .sny files (which are the most important), your recovery part
 
 Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of SVRP. Proceed with the installation.
 
-Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (example: "C:\SVRP").
+Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (default: "C:\SVRP").
 
 The program must be ran as administrator.
 
