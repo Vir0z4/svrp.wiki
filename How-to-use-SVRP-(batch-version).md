@@ -6,7 +6,7 @@ If you do not have .sny files (which are the most important), your recovery part
 
 ## Installing SVRP
 
-Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of SVRP. Proceed with the installation. **SVRP is flagged as a virus by some antiviruses as it uses BAT to EXE convertion! It is a false positive!**
+Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of SVRP. Proceed with the installation.
 
 Make sure you are installing SVRP in a writable directory which complete path does not contain spaces (default: "C:\SVRP").
 
