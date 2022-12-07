@@ -24,7 +24,7 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Type `format fs=ntfs quick`
 
-* Type `assign letter=C` (if C is already assigned, deassign the other partition that is currently assigned C, using `select volume (enter number)` and `remove letter=c`
+* Type `assign letter=C` (if C is already assigned, deassign the other partition that is currently assigned C, using `select volume (enter number)` and `remove letter=c`, then select the other partition we were creating and assign it C.
 
 * Type `active`
 
