@@ -18,7 +18,7 @@ Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just t
 
 * Then, type `select disk (disk number)`
 
-* Type `clean`(THIS WILL WIPE ALL DATA ON DISK)
+* Type `clean` (THIS WILL WIPE ALL DATA ON DISK)
 
 * Type `create partition primary`
 
