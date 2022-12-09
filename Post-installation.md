@@ -6,6 +6,8 @@ After Windows has been successfully installed, **it is important** to let it boo
 
 You must go through OOBE (Out-of-box experience) before using the system.
 
+If you're having any issues, please see the [Troubleshooting](https://github.com/Vir0z4/svrp/wiki/Troubleshooting) page.
+
 ## Applications
 
 Sometimes, all applications are already installed, and sometimes, only some are installed. 
