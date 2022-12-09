@@ -6,6 +6,8 @@ You then need a copy of [wimlib-imagex](https://wimlib.net) (we recommend the "w
 
 Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just transferred to your PE environment media, or on another USB drive or media.
 
+If you're having any issues, please see the [Troubleshooting](https://github.com/Vir0z4/svrp/wiki/Troubleshooting) page.
+
 ## Initial setup
 
 * First, boot into the PE environment on the target machine, and enter the command prompt (using Shift+F10 or "Repair your computer").
