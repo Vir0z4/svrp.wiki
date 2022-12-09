@@ -4,8 +4,7 @@ For support, please join the [Sony MegaServer](https://discord.gg/EdccRK73nC) Di
 
 ### Process 1: Write failed
 
-This problem sometimes happens on newer versions of Windows (11 & 10). Using SVRP on Windows 7 fixes the problem. 
-A solution is currently being investigated.
+This problem happens because the file is in read-only. To fix this issue, right click on the patchable file, go to `Properties`, and uncheck `Read-Only`. Then click on `Apply`.
 
 ### Process 1: Read failed
 
@@ -26,5 +25,3 @@ To install x64 WIMs (some older recoveries contain 32-bit Windows, and newer one
 ### BSOD: Windows did not find any installed, licensed language packs for the system default UI language (0x0000012a)
 
 This error is currently being investigated.
-
-WIP
