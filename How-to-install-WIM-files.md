@@ -44,4 +44,4 @@ Then, to create the boot files, you must use this command:
 
 If the command is unknown, use a Windows 10 PE.
 
-**Proceed to [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide.**[x86_64-bin.zip](https://wimlib.net/downloads/wimlib-1.13.6-windows-x86_64-bin.zip)	2
+**Proceed to [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide.**
