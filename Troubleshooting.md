@@ -21,6 +21,8 @@ To install x64 WIMs (some older recoveries contain 32-bit Windows, and newer one
 
 ## Errors on first boot (Windows)
 
-WIP
+### BSOD: Windows did not find any installed, licensed language packs for the system default UI language
+
+This error is currently being investigated.
 
 WIP
