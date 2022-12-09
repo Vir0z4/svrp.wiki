@@ -4,6 +4,8 @@ If you do not have .sny files (which are the most important), your recovery part
 
 **Make sure that you copied all the files to a writable folder which path contains no spaces!** (example: "C:\patchfiles")
 
+If you're having any issues when using SVRP, please see the [Troubleshooting](https://github.com/Vir0z4/svrp/wiki/Troubleshooting) page.
+
 ## Installing SVRP
 
 Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of SVRP. Proceed with the installation.
