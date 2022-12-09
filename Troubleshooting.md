@@ -36,7 +36,7 @@ This error happens when the recovey is not in English (US). To fix this issue, y
 
 * Download `en-US` and `language of recovery` language packs from [here](https://archive.org/details/windows-7-mui-all-language-packs-sp0-sp1-x86-x64). Make sure you download the correct language pack (SP0 or SP1, x86 or x64).
 
-* Rename the downloaded executable (exe) to `lp1.cab` and `lp2.cab`.
+* Rename the downloaded language pack executables (exe) to `lp1.cab` and `lp2.cab`.
 
 * Go back to Win Toolkit, and click on `Add`, `Add Updates` on the top left.
 
