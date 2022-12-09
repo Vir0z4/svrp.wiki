@@ -2,7 +2,7 @@
 
 First, you need a Windows PE environment that you can run on the target machine (Windows ISOs, etc...). 
 
-You then need a copy of [wimlib-imagex](https://wimlib.net) (we recommend the "windows-i686-bin" version for maximum compatibility). Extract the program, then copy it over to the root of your PE environment media, or on another USB drive or media.
+You then need a copy of [wimlib-imagex](https://wimlib.net) (we recommend the "windows-x86_64-bin" version for maximum compatibility). Extract the program, then copy it over to the root of your PE environment media, or on another USB drive or media.
 
 Then, copy over the WIM file SVRP created to the wimlib-imagex folder you just transferred to your PE environment media, or on another USB drive or media.
 
@@ -42,4 +42,4 @@ Then, to create the boot files, you must use this command:
 
 If the command is unknown, use a Windows 10 PE.
 
-**Proceed to [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide.**
+**Proceed to [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide.**[x86_64-bin.zip](https://wimlib.net/downloads/wimlib-1.13.6-windows-x86_64-bin.zip)	2
