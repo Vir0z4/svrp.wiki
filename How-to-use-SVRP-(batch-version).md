@@ -18,7 +18,7 @@ The program **must be ran from the executable** (SVRP.exe), **not** the batch fi
 
 * Start the program. Type "1" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
-* After that, you will be asked to enter the full name of the first patchable file, which usually has the shortest name (example: "sony.sny" or "p2.sny"). You also need to enter the file extention.
+* After that, you will be asked to enter the full name of the first patchable file, which usually has the shortest name (example: "sony.sny" or "p2.sny"). You also need to enter the file extension.
 
 * Process 1 will start. This process usually takes around 2-3 seconds. If an error happened during the process, please try again. **If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue.**
 
@@ -36,7 +36,7 @@ Please only extract .mod files after installing Windows.
 
 * Start the program. Type "2" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
-* After that, you will be asked to enter the full name of the .mod file to be extracted (example: "MODJ-164418.mod"). You also need to enter the file extention.
+* After that, you will be asked to enter the full name of the .mod file to be extracted (example: "MODJ-164418.mod"). You also need to enter the file extension.
 
 * Process 1 will start. This process usually takes around 2-3 seconds. If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue. Some .mod files will show "Invalid header bytes detected" in this process, please continue anyway.
 
