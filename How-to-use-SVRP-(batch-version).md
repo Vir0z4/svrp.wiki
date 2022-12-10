@@ -32,12 +32,16 @@ To learn more on how to install the WIM file (Windows), please visit [this page]
 
 Please only extract .mod files after installing Windows.
 
+* Make sure that all the names of .mod files **don't contain spaces**.
+
 * Start the program. Type "2" and press enter. You will then be asked to copy and paste the full path to the folder with patchable files.
 
 * After that, you will be asked to enter the full name of the .mod file to be extracted (example: MODJ-164418.mod). You also need to enter the file extention.
 
-* Process 1 will start. This process usually takes around 2-3 seconds. If an error happened during the process, please try again. **If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue.**
+* Process 1 will start. This process usually takes around 2-3 seconds. If you already ran this process on this file and it was successful, it will always show an error when ran again, however please continue. Some .mod files will show "Invalid header bytes detected" in this process, please continue anyway.
 
 * Press enter to continue with process 2.
 
 * If process 2 succeded without errors, the extracted .mod should be in the "extract" folder in the input folder (folder with patchable files).
+
+* You are asked if you want to extract another .mod file (in the same directory), or go back to menu.
