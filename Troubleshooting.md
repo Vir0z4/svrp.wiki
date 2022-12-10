@@ -4,7 +4,7 @@ For support, please join the [Sony MegaServer](https://discord.gg/EdccRK73nC) Di
 
 ### Process 1: `Write failed`
 
-This problem happens because the file is in read-only. To fix this issue, right click on the patchable file, go to `Properties`, and uncheck `Read-Only`. Then click on `Apply`.
+This problem happens because the file is in read-only, and SVRP failed to remove the attribute. To fix this issue, right click on the patchable file, go to `Properties`, and uncheck `Read-Only`. Then click on `Apply`.
 
 ### Process 1: `Read failed`
 
