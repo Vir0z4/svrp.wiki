@@ -44,4 +44,4 @@ Please only extract .mod files after installing Windows.
 
 * If process 2 succeded without errors, the extracted .mod should be in the "extract" folder in the input folder (folder with patchable files).
 
-* You are asked if you want to extract another .mod file (keeps the directory stored so that you don't need to enter it again), or go back to menu.
+* You are asked if you want to extract another .mod file (in the same folder you inputted), or go back to menu.
