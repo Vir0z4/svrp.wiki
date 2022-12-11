@@ -1,5 +1,7 @@
 ## First boot
 
+For BSOD issues related to language packs, etc, please see the [Troubleshooting](https://github.com/Vir0z4/svrp/wiki/Troubleshooting) page.
+
 After Windows has been successfully installed, **it is important** to let it boot and reboot a couple times.
 
 **If you stay stuck on an "Administrator" or "SYSTEM" user**, you should be able to find a Sysprep window open, on which you need to click on the reboot button. 
