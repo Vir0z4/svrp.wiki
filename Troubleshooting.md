@@ -24,7 +24,7 @@ To install x64 WIMs (some older recoveries contain 32-bit Windows, and newer one
 
 ### BSOD: `Windows did not find any installed, licensed language packs for the system default UI language (0x0000012a)`
 
-This error happens when the recovey is not in English (US), or when no language pack was included in the WIM at all. To fix this issue, you must download and integrate language packs in the WIM.
+This error happens when the WIM doesn't have language packs pre-installed. To fix this issue, you must download and integrate language packs in the WIM.
 
 **For Windows 7:**
 
@@ -34,7 +34,7 @@ This error happens when the recovey is not in English (US), or when no language 
 
 * Click on `Updates + Languages` tab.
 
-* Download `en-US` (and `language of recovery` if your recovery wasn't in English US) language pack from [here](https://archive.org/details/windows-7-mui-all-language-packs-sp0-sp1-x86-x64). Make sure you download the correct language pack (SP0 or SP1, x86 or x64).
+* Download `en-US` (and `language of recovery` if your recovery isn't in English US) language pack from [here](https://archive.org/details/windows-7-mui-all-language-packs-sp0-sp1-x86-x64). Make sure you download the correct language pack (SP0 or SP1, x86 or x64).
 
 * Execute the language pack executable (exe), and shortly after it was opened, you should see a `lp.cab` file in the folder where the language pack executable is located. Select the file, and do `CTRL+C` and `CTRL+V` before it disappears. Do the same for the second language pack if you have downloaded two.
 
