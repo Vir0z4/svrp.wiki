@@ -38,11 +38,11 @@ This error happens when the WIM doesn't have language packs pre-installed. To fi
 
 * Execute the language pack executable (exe), and shortly after it was opened, you should see a `lp.cab` file in the folder where the language pack executable is located. Select the file, and do `CTRL+C` and `CTRL+V` before it disappears. Do the same for the second language pack if you have downloaded two.
 
-* If you have two language packs, rename the first to `lp1.cab` and the second to `lp2.cab`.
+* Rename `lp - Copy.cab` to `lp1.cab` (if you have two language packs, rename the second to `lp2.cab`).
 
 * Go back to Win Toolkit, and click on `Add`, `Add Updates` on the top left.
 
-* Select `lp.cab` (or `lp1.cab` and `lp2.cab`) and click on open.
+* Select `lp1.cab` (or `lp1.cab` and `lp2.cab`) and click on open.
 
 * Click on `Start` on the top left. The WIM will be rebuilt with the language packs integrated.
 
