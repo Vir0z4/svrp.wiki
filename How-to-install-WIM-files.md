@@ -34,7 +34,9 @@ If you're having any issues, please see the [Troubleshooting](https://github.com
 
 ## Applying the WIM
 
-* Navigate to the area where you transferred wimlib-imagex with the command `cd (path)` (find partition letter using diskpart)
+* Find the drive letter of whatever media you transferred wimlib-imagex to (using diskpart, or notepad). To switch drive letter on CMD, simply type `(drive letter):`
+
+* Navigate to the area where you transferred wimlib-imagex with the command `cd (path)`
 
 * To start the installation, execute the command `wimlib-imagex.exe apply (name).wim 1 C:`
 
