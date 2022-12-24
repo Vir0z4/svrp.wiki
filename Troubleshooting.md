@@ -26,6 +26,8 @@ If you are currently using wimlib-imagex "windows-i686-bin", which is the 32-bit
 
 ## Errors on first boot (Windows)
 
+**If you can see a BSOD at boot, but can't get a grasp of what it's saying, record a video using your phone, then stop on a frame with the BSOD.**
+
 ### BSOD: `Windows did not find any installed, licensed language packs for the system default UI language (0x0000012a)`
 
 This error happens when the WIM doesn't have language packs pre-installed. To fix this issue, you must download and integrate language packs in the WIM.
