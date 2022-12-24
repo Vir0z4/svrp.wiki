@@ -20,6 +20,10 @@ This error usually means that process 1 failed, or you inputted the wrong "first
 
 To install x64 WIMs (some older recoveries contain 32-bit Windows, and newer ones, 64-bit), you need the x64 version of wimlib-imagex. Using the x64 version should fix this problem.
 
+### `This version of wimlib-imagex.exe is not compatible with the version of Windows you're running`
+
+If you are currently using wimlib-imagex "windows-i686-bin", which is the 32-bit version, switch to the "windows-x86_64-bin", which is the 64-bit, and vice-versa.
+
 ## Errors on first boot (Windows)
 
 ### BSOD: `Windows did not find any installed, licensed language packs for the system default UI language (0x0000012a)`
