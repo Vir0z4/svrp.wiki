@@ -20,7 +20,7 @@ This error happens when the WIM doesn't have language packs pre-installed. To fi
 
 * Download `en-US` (and `language of recovery` if your recovery isn't in English US) language pack from [here](https://archive.org/details/windows-7-mui-all-language-packs-sp0-sp1-x86-x64). Make sure you download the correct language pack (SP0 or SP1, x86 or x64).
 
-* Click on `Add` on the top left, then `Package files`, then select the language pack executable(s).
+* On NTlite, click on `Add` on the top left, then `Package files`, then select the language pack executable(s).
 
 * Click on `Apply` on the menu. Then, click on `Process` on the top left.
 
