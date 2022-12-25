@@ -28,6 +28,8 @@ This error happens when the WIM doesn't have language packs pre-installed. To fi
 
 * If NTlite fails to integrate the lanugage pack(s), try downloading the language pack for the other service pack (SP0 if you downloaded SP1, and vice-versa). Make sure you're on Windows 10 or 11, otherwise this process will fail!
 
+* Apply the WIM again using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
+
 ### **Alternative solution if NTlite doesn't work:**
 
 * Install and open [Win Toolkit](https://www.majorgeeks.com/files/details/win_toolkit.html).
@@ -47,6 +49,8 @@ This error happens when the WIM doesn't have language packs pre-installed. To fi
 * Select `lp1.cab` (and `lp2.cab`) and click on open.
 
 * Click on `Start` on the top left. The WIM will be rebuilt with the language packs integrated.
+
+* Apply the WIM again using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
 
 ### **For Windows Vista:**
 
