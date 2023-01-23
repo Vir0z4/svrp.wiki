@@ -2,6 +2,8 @@
 
 Please mount your recovery partition, insert your recovery discs, or extract ISOs (using 7-Zip or Win-RAR).
 
+For Windows 7 users, disable `Hide extentions for known file types`, and for Windows 8/8.1/10/11 users, enable `File name extentions`.
+
 ## Getting .sny files
 
 **.sny files contain the WIM (Windows installation).**
