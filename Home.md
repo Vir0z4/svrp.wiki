@@ -13,4 +13,4 @@ For troubleshooting, please [this page](https://github.com/Vir0z4/svrp/wiki/Trou
 ## Outdated
 
 
-[How to use SVRP Batch](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(batch-version)).
+[How to use SVRP Batch](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(batch-version))
