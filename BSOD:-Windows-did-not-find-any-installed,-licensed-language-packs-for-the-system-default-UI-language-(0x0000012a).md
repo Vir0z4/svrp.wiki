@@ -1,4 +1,4 @@
-This error happens when the WIM doesn't have language packs pre-installed. To fix this issue, you must download and integrate language packs in the WIM.
+This error happens on all Windows 7 recoveries. It means the WIM doesn't have language packs pre-installed. To fix this issue, you must download and integrate language packs in the WIM.
 
 ### **For Windows 7 recoveries (NTlite method):**
 
