@@ -10,7 +10,7 @@ If you're having any issues, please see the [Troubleshooting](https://github.com
 
 ## Windows 7 recoveries
 
-To install Windows 7 recoveries, you must go through with [this guide](https://github.com/Vir0z4/svrp/wiki/BSOD:-Windows-did-not-find-any-installed,-licensed-language-packs-for-the-system-default-UI-language-(0x0000012a)) before installing the WIM. Only for Windows 7.
+To install Windows 7 recoveries, you must go through with [this guide](https://github.com/Vir0z4/svrp/wiki/BSOD:-Windows-did-not-find-any-installed,-licensed-language-packs-for-the-system-default-UI-language-(0x0000012a)) **before installing the WIM**. Only for Windows 7.
 
 ## Initial setup
 
