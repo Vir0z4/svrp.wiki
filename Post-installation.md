@@ -10,7 +10,7 @@ If you're having any issues, please see the [Troubleshooting](https://github.com
 
 ## Applications
 
-Sometimes, all applications are already installed, and sometimes, only some are installed. 
+Sometimes, all applications are already installed, sometimes, only some are installed, and sometimes, none are installed.
 
 If not all are installed, you must install them by extracting .mod files.
 
