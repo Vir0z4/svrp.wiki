@@ -1,3 +1,5 @@
+**Batch version is outdated and recommended to advanced users only! Please use the [GUI version](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version)).**
+
 ## Preparations
 First, copy all the patchable (.sny and .mod) files from your recovery partition or discs using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files). 
 If you do not have .sny files (which are the most important), your recovery partition or discs aren't supported yet. If you don't have .mod files, but only .sny files, you can continue.
