@@ -18,7 +18,7 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 * After that, you will be asked to enter input folder, which is the folder that contains all the .sny files, an output folder, which is where the WIM will be saved, and name of the first .sny file (usually has the shortest name, like "sony.sny" or "p2.sny"). You also need to enter the file extension.
 
-* Click on `Patch`, and process 1 will start. This process usually takes around 2-3 seconds. If an error happened during the process, please try again.
+* Click on `Patch`, and process 1 will start. This process usually takes around 2-3 seconds.
 
 * Press enter to continue with process 2.
 
