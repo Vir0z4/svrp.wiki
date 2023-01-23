@@ -34,7 +34,7 @@ Please only extract .mod files after installing Windows.
 
 * Start the program. Click on `.mod`. You will then have 2 options, automatic patcher, and manual patcher. If you want to extract multiple .mod files, it is recommended to use the automatic patcher. If you want to extract one .mod file at a time, use the manual patcher.
 
-* You will be asked to enter input folder, which is the folder that contains all the .mod files, an output folder, which is where the .mod files will be extracted. For the manual patcher, you also need to enter the full name of the .mod file you desire to patch (example: "MODJ-164418.mod").
+* You will be asked to enter input folder, which is the folder that contains all the .mod files, and an output folder, which is where the .mod files will be extracted. For the manual patcher, you also need to enter the full name of the .mod file you desire to patch (example: "MODJ-164418.mod").
 
 * Click on `Auto extract`, or `Extract` for manual patcher, and process 1 will start. This process usually takes around 2-3 seconds.
 
