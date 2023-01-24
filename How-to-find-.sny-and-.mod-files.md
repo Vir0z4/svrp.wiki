@@ -27,13 +27,15 @@ Please continue with the guide on [how to use SVRP](https://github.com/Vir0z4/sv
 
 Sometimes, .mod files are already bundled inside .sny files. **So before taking care of .mod files, please extract the WIM from .sny files and install Windows.**
 
-Check [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide for more information on applications.
-
 **In order to find .mod files**, use the "Search" function on Windows Explorer, simply by typing `.mod` (make sure to check **all** discs!). 
 Then, copy all desired files to a **writable folder which path does not contain spaces**.
+
+Make sure to not confuse .mod files with files that contain mod in the name! We only want the files with the `.mod` file extension (for example "MODJ-164441.mod", **not** "MODSYSAP.dll").
 
 These files sometimes have random names, or are named after the application inside. Both are equally important.
 
 If you do not have any .mod files, but have .sny files, you can use SVRP.
+
+Check [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) guide for more information on applications.
 
 Please continue with the guide on [how to use SVRP](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version)).
