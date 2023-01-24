@@ -28,9 +28,9 @@ This error happens on all Windows 7 recoveries. It means the WIM doesn't have la
 
 * If NTlite fails to integrate the lanugage pack(s), try downloading the language pack for the other service pack (SP0 if you downloaded SP1, and vice-versa). Make sure you're on Windows 10 or 11, otherwise this process will fail!
 
-* Apply the WIM again using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
+* Apply the WIM using [this guide](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
 
-### **Alternative solution if NTlite doesn't work:**
+### **Alternative solution if NTlite doesn't work (not recommended):**
 
 * Install and open [Win Toolkit](https://www.majorgeeks.com/files/details/win_toolkit.html).
 
