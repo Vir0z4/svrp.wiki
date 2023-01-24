@@ -1,16 +1,22 @@
 ## Welcome to SVRP documentation
 
-**Start here!** For the guide on how to find .sny and .mod files, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files).
+### Start here!
 
-For information on how to use SVRP, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version)).
+[How to find .sny and .mod files](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files)
 
-To get to know how to install a WIM file, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
+### Using SVRP
 
-For post-installation instructions, please visit [this page](https://github.com/Vir0z4/svrp/wiki/Post-installation).
+[How to use SVRP](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version))
 
-For troubleshooting, please [this page](https://github.com/Vir0z4/svrp/wiki/Troubleshooting).
+### Installation
+
+[How to install a WIM file](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files)
+
+[Post-installation instructions](https://github.com/Vir0z4/svrp/wiki/Post-installation)
+
+### Troubleshooting
+
+For troubleshooting, please visit [this page](https://github.com/Vir0z4/svrp/wiki/Troubleshooting).
 
 ## Outdated
-
-
-[How to use SVRP Batch](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(batch-version))
+[How to use SVRP Batch](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(batch-version)) (not recommended, for advanced users only)
