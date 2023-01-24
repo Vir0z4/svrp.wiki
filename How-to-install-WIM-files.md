@@ -30,7 +30,7 @@ To install Windows 7 recoveries, you must go through with [this guide](https://g
 
 * Type `format fs=ntfs quick`
 
-* Type `assign letter=C` (if C is already assigned, deassign the other partition that is currently assigned C, using `select volume (enter number)` and `remove letter=c`, then select the partition we were creating and assign it C.
+* Type `assign letter=C` (if C is already assigned, deassign the other partition that is currently assigned C, using `select volume (enter number)` and `remove letter=c`, then select the partition we were creating and assign it C)
 
 * Type `active`
 
