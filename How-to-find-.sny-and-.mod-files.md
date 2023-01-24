@@ -8,13 +8,17 @@ For Windows 7 users, disable `Hide extentions for known file types`, and for Win
 
 **.sny files contain the WIM (Windows installation).**
 
-Sony sometimes hid the files. On some recoveries, you can find them on the root, but on others, they are hidden in the "data" folder.
+On some recoveries, you can find them on the root directory, but on others, they are hidden in the "data" folder.
 
-**In order to find them quickly**, use the "Search" function on explorer simply by typing `.sny` (make sure to check **all** discs!). Then, copy all the files to a **writable folder which path does not contain spaces**.
+**In order to find them quickly**, use the "Search" function on Windows Explorer, simply by typing `.sny` (make sure to check **all** discs!). Then, copy all the files to a **writable folder which path does not contain spaces**.
+
+Make sure to not confuse .sny files with files that contain sny in the name! We only want the files with the `.sny` file extension (for example "sony.sny", **not** "SNYHDRCV.dll").
 
 **Sometimes no .sny files can be found on the first recovery disc**, but can be found on the second, third, or vice versa. 
 
 If no .sny files can be found, your recovery is not yet supported.
+
+Please continue with the
 
 ## Getting .mod files
 
