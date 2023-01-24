@@ -1,6 +1,6 @@
 ## Welcome to SVRP documentation
 
-For the guide on how to find .sny and .mod files, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files).
+**Start here!** For the guide on how to find .sny and .mod files, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-find-.sny-and-.mod-files).
 
 For information on how to use SVRP, please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version)).
 
