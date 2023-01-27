@@ -24,7 +24,7 @@ Download the [latest release](https://github.com/Vir0z4/svrp/releases/latest) of
 
 * If process 2 succeded without errors, you should now find your WIM file in the output directory.
 
-To learn more on how to install the WIM file (Windows), please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).
+**To learn more on how to install the WIM file (Windows), please visit [this page](https://github.com/Vir0z4/svrp/wiki/How-to-install-WIM-files).**
 
 ## Using SVRP for .mod files (applications)
 
@@ -41,3 +41,5 @@ Please only extract .mod files after installing Windows.
 * Press enter to continue with the next file (auto patcher). Press enter to continue with process 2 (manual patcher).
 
 * If process 2 succeded without errors, the extracted .mod should be in the output folder.
+
+**Install applications using the guide on the [Post-installation](https://github.com/Vir0z4/svrp/wiki/Post-installation) page.**
