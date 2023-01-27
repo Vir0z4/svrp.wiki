@@ -8,8 +8,8 @@
 
 After Windows has been successfully installed, let it get to the Desktop. 
 
-If it restarts into OOBE without any input from your part, you must go through with OOBE and install the applications (how-to below) after. 
-**If it does not restart into OOBE**, you should be able to see a Sysprep window. **Install the applications before clicking reboot on the Sysprep window!**
+If it restarts into OOBE without any input from your part, you must go through with OOBE and install the applications after (how-to below). 
+**If it does not restart into OOBE**, install the applications, and then you should be able to find a Sysprep window, click on restart.
 
 ## Information about applications
 
