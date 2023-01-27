@@ -1,4 +1,4 @@
-## Welcome to SVRP documentation
+## Welcome to SVRP documentation!
 
 ### Start here!
 
