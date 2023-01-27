@@ -21,7 +21,7 @@ If not all are installed, you must install them by extracting .mod files.
 
 Please only install the apps that are not installed, don't reinstall ones that are already installed.
 
-## How to install .mod files
+## How to install applications (.mod files)
 
 * First, extract all the .mod files using SVRP. Please see the guide on [how to use SVRP](https://github.com/Vir0z4/svrp/wiki/How-to-use-SVRP-(GUI-version)).
 
