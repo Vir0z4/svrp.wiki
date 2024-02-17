@@ -1,1 +1,1 @@
-2023 • Vir0z4 Network IT
+© 2024 Vir0z4 Network IT
