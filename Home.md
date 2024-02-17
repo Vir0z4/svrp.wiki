@@ -1,3 +1,3 @@
-# Documentation has moved to [svrp.vir0z4.com](https://svrp.vir0z4.com)!
+# Documentation has moved to [svrp.vaiolibrary.com](https://svrp.vaiolibrary.com)!
 
 Please use the new documentation.
